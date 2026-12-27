@@ -23,6 +23,12 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
 - **200+ animations**, from minimalist to artistic, that stay away during games
 - **Addons:** Cursor Lab, Islamic prayer times, a game overlay, dictation on Win+H, wallpapers (200 free photos and 25 videos), and EchoNote (needs the EchoNote app)
 
+## New in 1.0.8
+
+- Murmur has a page in the floating island: quick settings and your last 5 dictations
+- Dictation on Win+H is ready sooner after signing in, and its pill shows every time
+- Small prayer times widget: texts no longer overlap
+
 ## New in 1.0.7
 
 - A file hub in the taskbar: drop files in, drag them out later

@@ -10,34 +10,37 @@ Mac UI on Windows: a floating island at the top, a glass taskbar at the bottom, 
 
 For Windows 11 (64-bit).
 
-1. Install the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64), if you don't have it yet.
-2. Download [Glassify.exe](https://github.com/damngamero/Glassify_Public/raw/main/Glassify.exe) and open it.
+Download [Glassify.exe](https://github.com/damngamero/Glassify_Public/raw/main/Glassify.exe) and open it. There is nothing else to install.
 
 Windows may say it doesn't recognise the app, because Glassify has no paid certificate yet. Updates arrive automatically; you can change that in Settings > Updates.
 
 ## What's inside
 
-- **Floating island** with weather, music, timers, call controls and up to 6 widgets
+- **Floating island** with weather, music, timers, call controls and a board of widgets you arrange yourself
 - **Glass taskbar** with folders, an app drawer and search
 - **Notification bubbles**, clipboard history and an emoji panel
 - **Seamless cross-device transfer** over your own network, with nothing to install on the phone
 - **200+ animations**, from minimalist to artistic, that stay away during games
-- **Addons:** Cursor Lab, Islamic prayer times, a game overlay, and EchoNote (needs the EchoNote app)
+- **Addons:** Cursor Lab, Islamic prayer times, a game overlay, dictation on Win+H, wallpapers (200 free photos and 25 videos), and EchoNote (needs the EchoNote app)
 
-## New in 1.0.6
+## New in 1.0.7
 
-- Showtime, and a tour you can play
-- Widgets on Home that you can drag, resize and remove
-- A gaming page, and eyes that watch films with you
-- Volume follows the headphones or speakers in use
-- Clearer texts throughout
+- A file hub in the taskbar: drop files in, drag them out later
+- Live previews of open windows, and a power button in the app drawer
+- Dictation on Win+H, as an addon: offline, after one download of a speech model
+- 200 free photos and 25 videos as wallpapers, as an addon
+- New widgets, shown as they will look, and an internet speed test
+- A thin bar in the bottom right corner that shows your desktop
+- Next, previous and 10-second buttons for videos
+- Nothing else to install any more
 
 ## Privacy
 
-No account and no tracking. Glassify goes online only for the weather, prayer times, web searches you start, updates and addons.
+No account and no tracking. Glassify goes online only for the weather, prayer times, web searches and speed tests you start, updates, addons, and the wallpapers and speech models you choose.
 
 ## The other files
 
 - `version.json` and `addons.json`: signed lists. Glassify checks the signature before it installs anything.
 - The `.dll` files: addons. Get them in Glassify, under Addons, not here.
+- `moving/`: the video wallpapers, with their makers and licences.
 - `LICENSES.txt`: the open-source parts Glassify uses.

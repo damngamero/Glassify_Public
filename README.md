@@ -2,9 +2,11 @@
 
 Mac UI on Windows: a floating island at the top, a glass taskbar at the bottom, and plenty of surprises in between. Free for life.
 
-[![Watch Showtime](videos/showtime.png)](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-Showtime-16x9.mp4)
+[![Watch the film](videos/glassify-2.0.jpg)](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-2.0.mp4)
 
-**Watch Showtime:** [widescreen (16:9)](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-Showtime-16x9.mp4) · [phone (9:16)](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-Showtime-9x16.mp4)
+**[Watch the film](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-2.0.mp4)** (90 seconds, with sound)
+
+Everything is optional. You choose what to use and switch off the rest.
 
 ## Download
 
@@ -21,7 +23,27 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
 - **Notification bubbles**, clipboard history and an emoji panel
 - **Seamless cross-device transfer** over your own network, with nothing to install on the phone
 - **200+ animations**, from minimalist to artistic, that stay away during games
-- **Addons:** Cursor Lab, Islamic prayer times, a game overlay, dictation on Win+H, wallpapers (200 free photos and 25 videos), and EchoNote (needs the EchoNote app)
+- **Addons**, each one optional:
+  - Cursor Lab: a mouse pointer of your own
+  - Crosshair Lab: crosshairs for your games. Some games forbid extra crosshairs, so check their rules first
+  - Game overlay: frame rate and temperatures in a corner of your game
+  - Wallpapers: 700+ free photos from all over the world and 25 videos, for desktop and lock screen
+  - Islamic prayer times
+  - Murmur: dictation on Win+H, offline after one download of a speech model
+  - EchoNote: records meetings and writes them down on your PC, after one download of a speech model
+  - Files: a file manager with tabs, set up from its own makers
+
+## New in 2.0.0
+
+- A new film and a new tour, where you pick the addons you would like
+- Rest on a window preview to see that window in full size
+- Hold Ctrl and click several apps to open them together
+- Drop a file on the printer to print it
+- New addons: Crosshair Lab and Files. EchoNote now comes complete, with nothing else to install
+- 700+ photos in the Wallpapers addon, and your wallpaper stays even without Glassify
+- Murmur types numbers as digits
+- Wi-Fi and Bluetooth: tap a row to connect, scan again, or refresh a connection
+- Every notification shows who it is from
 
 ## New in 1.0.8
 

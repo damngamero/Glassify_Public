@@ -33,6 +33,10 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
   - EchoNote: records meetings and writes them down on your PC, after one download of a speech model
   - Files: a file manager with tabs, set up from its own makers
 
+## New in 2.0.2
+
+- Fixed: after locking the PC, Space or a letter could open the language panel and others by itself
+
 ## New in 2.0.1
 
 - Choose one microphone for Murmur and EchoNote, in Settings > System

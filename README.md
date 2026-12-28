@@ -1,6 +1,8 @@
-# Glassify
+# Glassify: a notch, floating island and glass taskbar for Windows 11
 
 Mac UI on Windows: a floating island at the top, a glass taskbar at the bottom, and plenty of surprises in between. Free for life.
+
+Glassify is a free desktop customization app for Windows 11. It brings a Dynamic Island style notch bar, a see-through custom taskbar, an app launcher with search, widgets, clipboard history and live wallpapers, all in one download.
 
 [![Watch the film](videos/glassify-2.0.jpg)](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-2.0.mp4)
 

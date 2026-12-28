@@ -33,6 +33,11 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
   - EchoNote: records meetings and writes them down on your PC, after one download of a speech model
   - Files: a file manager with tabs, set up from its own makers
 
+## New in 2.0.1
+
+- Choose one microphone for Murmur and EchoNote, in Settings > System
+- Fixed: Murmur and other addons could get stuck after an update. If yours did, it puts itself right with this version
+
 ## New in 2.0.0
 
 - A new film and a new tour, where you pick the addons you would like

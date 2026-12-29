@@ -22,6 +22,7 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
 
 - **Floating island** with weather, music, timers, call controls and a board of widgets you arrange yourself
 - **Glass taskbar** with folders, an app drawer and search
+- **Refresh connection**: one tap for Wi-Fi or your Bluetooth headphones, no more disconnecting and connecting again by hand
 - **Notification bubbles**, clipboard history and an emoji panel
 - **Seamless cross-device transfer** over your own network, with nothing to install on the phone
 - **200+ animations**, from minimalist to artistic, that stay away during games
@@ -34,6 +35,31 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
   - Murmur: dictation on Win+H, offline after one download of a speech model
   - EchoNote: records meetings and writes them down on your PC, after one download of a speech model
   - Files: a file manager with tabs, set up from its own makers
+
+## New in 2.1
+
+[![Watch what's new](videos/glassify-2.1.jpg)](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-2.1-whats-new.mp4)
+
+**[Watch what's new](https://github.com/damngamero/Glassify_Public/raw/main/videos/Glassify-2.1-whats-new.mp4)** (30 seconds, with sound)
+
+- A volume for every app: press the arrow beside the volume bar
+- Wi-Fi without internet? Glassify asks whether to switch to another saved network or wait
+- **Circle to search** (Win+Shift+G): drag a box around anything on your screen, then search it with Google Lens, translate it, or copy just the words you need (Win+Shift+T goes straight to the text)
+- Translate offline too: the translation lies right over the original text, on your screen. 58 languages, each downloaded once. Choose "This PC only" and nothing you select is sent anywhere
+- Pick any color on the screen (Win+Shift+C)
+- Search does sums and converts units
+- Study mode: a timer, do not disturb, and your week at a glance
+- App sets: open a group of apps and put their windows in place with one click. They sit on top of the Apps window and can be pinned to the taskbar; the apps below are sorted by last used
+- Choose which Wi-Fi networks and Bluetooth devices connect by themselves
+- A Help page with all shortcuts and quick answers
+- Tidy desktop: clear out old things and line up the rest. Right-click the desktop (in Windows 11 it is under Show more options), or type it in the search
+- Right-click menus follow your look
+- The moving light along the edges comes at most once every five minutes
+- Up to five alarms, each with its own sound (while the PC is on and awake)
+- Drag an app into or out of a taskbar folder without anything jumping
+- Addons are a store now: pictures, what each one does, get it or remove it, and their windows follow your look
+- The apps window as a grid, a list or sorted into groups
+- A clearer calendar, with Hijri dates if you want them
 
 ## New in 2.0.3
 
@@ -81,7 +107,7 @@ Windows may say it doesn't recognise the app, because Glassify has no paid certi
 
 ## Privacy
 
-No account and no tracking. Glassify goes online only for the weather, prayer times, web searches and speed tests you start, updates, addons, and the wallpapers and speech models you choose.
+No account and no tracking. Glassify goes online only for the weather, prayer times, web searches and speed tests you start, what you search or translate from your screen with Google, languages for offline translation, updates, addons, and the wallpapers and speech models you choose.
 
 ## The other files
 
